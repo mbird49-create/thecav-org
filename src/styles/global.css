@@ -470,3 +470,16 @@ li a.text-oxblood {
     color: #000 !important;
   }
 }
+
+/* Print: hide the footer newsletter text link so the footer prints exactly as before,
+   and on /join keep the footer's two blocks together on one page */
+@media print {
+  .footer-newsletter {
+    display: none !important;
+  }
+
+  body:has(.join-newsletter) footer {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
