@@ -261,6 +261,15 @@ body {
   .prose-cav-study thead {
     display: table-header-group;
   }
+  /* Keep a heading or a one-line lead-in with the list or table it introduces. */
+  .prose-cav-study p:has(+ :is(ul, ol, table)) {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  .prose-cav-study :is(ul, ol, table) {
+    break-before: avoid;
+    page-break-before: avoid;
+  }
 }
 
 /* ------------------------------------------------------------------ */
