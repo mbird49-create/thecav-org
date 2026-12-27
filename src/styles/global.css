@@ -270,6 +270,17 @@ body {
     break-before: avoid;
     page-break-before: avoid;
   }
+  /* Keep a table note or footnote intact, and with the table it annotates. */
+  .prose-cav-study table {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  .prose-cav-study table + p {
+    break-before: avoid;
+    page-break-before: avoid;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
 }
 
 /* ------------------------------------------------------------------ */
@@ -487,6 +498,7 @@ li a.text-oxblood {
     display: none !important;
   }
 
+  footer,
   body:has(.join-newsletter) footer {
     break-inside: avoid;
     page-break-inside: avoid;
